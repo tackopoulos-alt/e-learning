@@ -1,0 +1,547 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- header -->
+
+    <header id="mainHeader">
+        <div class="container">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <strong>E-LEARNING.</strong>
+            </div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="menu">
+                    <li><a href="#">Acceuil</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Cours</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#" class="commonBTN">S'inscrire</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text" data-aos="fade-right">
+            <h1 class="heading heroHeading">Investir dans <br> le savoir et <br> <span>Votre Avenir</h1>
+            <p>Un programme d'apprentissage en ligne a été développé pour servir de vecteur de diffusion de solutions
+                d'apprentissage multimédia pour votre entreprise.</p>
+
+            <div class="stats">
+                <button class="commonBTN" style="height: 45px;">Contact</button>
+                <div>
+                    <span id="courseCount">0</span>+<br />
+                    <span class="counterText">Cours de carrière</span>
+                </div>
+                <div>
+                    <span id="studientCount">0</span>+<br />
+                    <span class="counterText">Nos étudiants</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image" data-aos="fade-left">
+            <img src="hero e-.png" class="userImage">
+            <img src="2-2.png" class="heroIcon1">
+            <img src="3-e-removebg-preview.png" class="heroIcon2">
+            <div class="circle-container">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- course category -->
+
+    <section class=" courseSection">
+        <h1 class="heading" data-aos="zoom-in">Découvrez les fondamentaux <br><span>cours de carrière</span></h1>
+        <div class="courses" data-aos="fade-right">
+            <div class="course">
+                <i class="fa-brands fa-uikit"></i>
+                <span>UI/UX <br>Design</span>
+                <hr>
+            </div>
+
+            <div class="course">
+                <i class="fa-solid fa-code"></i>
+                <span>web <br>Development</span>
+                <hr>
+            </div>
+
+            <div class="course">
+                <i class="fa-brands fa-uikit"></i>
+                <span>UI/UX <br>Design</span>
+                <hr>
+            </div>
+
+            <div class="course">
+                <i class="fa-brands fa-readme"></i>
+                <span>Apprentissage <br>pratique</span>
+                <hr>
+            </div>
+            <div>
+                <button class="commonBTN" style="height: 45px; margin-top: 65px;">
+                    <i class="fa-solid fa-arrow-right"></i></button>
+                <br /><br />
+                <span class="browseALL">Parcourir Tout</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- about section -->
+
+    <section class="aboutSection">
+        <div class="image-box" data-aos="zoom-in">
+            <div class="purple-corner"></div>
+            <img src="e-4.jpeg">
+        </div>
+        <div class="text-box" data-aos="fade-right">
+            <small>A propos</small>
+            <h1 class="heading">L’excellence de la <br> <span>Formation en ligne</span></h1>
+            <span class="highlight">Agence numérique créative et professionnelle!</span>
+            <p>Notre plateforme E-learning offre une expérience d’apprentissage moderne, simple et accessible à tous.
+                Elle propose des contenus de qualité dans un environnement intuitif et interactif.</p>
+            <p>Nous combinons innovation et expertise digitale pour aider chacun à développer ses compétences et
+                apprendre efficacement, à son propre rythme.</p>
+            <button class="commonBTN">Voir plus</button>
+        </div>
+    </section>
+
+    <!-- course card section -->
+
+    <section class="courses-section">
+        <h1 class="heading" data-aos="zoom-in">
+            Apprenez, explorez, progressez <br>
+            avec <span>nos cours phares</span></h1>
+        <p class="desc" data-aos="zoom-in">
+            Un programme d'apprentissage en ligne a été développé pour servir de vecteur de diffusion de solutions
+            d'apprentissage multimédia pour votre entreprise.
+        </p>
+
+        <div class="courses" data-aos="fade-right">
+            <!-- card 1 -->
+            <div class="course-card">
+                <img src="pithon.jpeg">
+                <p class="lesson">20 Leçons</p>
+                <h3>Programmation pour tous: Premiers pas avec Python</h3>
+                <div class="price">
+                    <span class="new">226.000 F</span>
+                    <span class="old">337.000 F</span>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span>4.9 Note</span>
+                </div>
+                <div class="bottom">
+                    <div class="students">
+                        <i class="fa-solid fa-users"></i> 246 Etudiants
+                    </div>
+                    <button class="commonBTN"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- card 2 -->
+            <div class="course-card">
+                <img src="htmlcsssjs.jpeg">
+                <p class="lesson">25 Leçons</p>
+                <h3>Développement Web Complet : HTML, CSS & JavaScript</h3>
+                <div class="price">
+                    <span class="new">199.000 F</span>
+                    <span class="old">289.000 F</span>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span>4.9 Note</span>
+                </div>
+                <div class="bottom">
+                    <div class="students">
+                        <i class="fa-solid fa-users"></i> 308 étudiants
+                    </div>
+                    <button class="commonBTN"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- card 3 -->
+            <div class="course-card">
+                <img src="js.jpeg">
+                <p class="lesson">18 Leçons</p>
+                <h3>JavaScript Moderne : Maîtrisez les bases et plus</h3>
+                <div class="price">
+                    <span class="new">189.000 F</span>
+                    <span class="old">270.000 F</span>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span>4.9 Note</span>
+                </div>
+                <div class="bottom">
+                    <div class="students">
+                        <i class="fa-solid fa-users"></i> 190 étudiants
+                    </div>
+                    <button class="commonBTN"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- card 4 -->
+            <div class="course-card">
+                <img src="UI UX Design Agency in Bangalore – Transform Your Digital Experience.jpeg">
+                <p class="lesson">15 Leçons</p>
+                <h3>UI/UX Design : Concevoir des expériences utilisateurs</h3>
+                <div class="price">
+                    <span class="new">175.000 F</span>
+                    <span class="old">250.000 F</span>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span>4.9 Note</span>
+                </div>
+                <div class="bottom">
+                    <div class="students">
+                        <i class="fa-solid fa-users"></i> 250 étudiants
+                    </div>
+                    <button class="commonBTN"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- card 5 -->
+            <div class="course-card">
+                <img src="react.jpeg">
+                <p class="lesson">22 Leçons</p>
+                <h3>React JS : Développez des applications modernes</h3>
+                <div class="price">
+                    <span class="new">210.000 F</span>
+                    <span class="old">320.000 F</span>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span>4.9 Note</span>
+                </div>
+                <div class="bottom">
+                    <div class="students">
+                        <i class="fa-solid fa-users"></i> 180 étudiants
+                    </div>
+                    <button class="commonBTN"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- card 6 -->
+            <div class="course-card">
+                <img src="e-com.jpeg">
+                <p class="lesson">21 Leçons</p>
+                <h3>Créer un Site E-commerce de A à Z</h3>
+                <div class="price">
+                    <span class="new">230.000 F</span>
+                    <span class="old">350.000 F</span>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span>4.9 Note</span>
+                </div>
+                <div class="bottom">
+                    <div class="students">
+                        <i class="fa-solid fa-users"></i> 108 étudiants
+                    </div>
+                    <button class="commonBTN"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- cta section -->
+
+    <section class="cta-section">
+        <div class="cta-text" data-aos="fade-right">
+            <h2>Prêt à commencer ?</h2>
+            <p>Rejoignez notre plateforme dès aujourd’hui et commencez à développer vos compétences avec des cours
+                modernes, accessibles et adaptés à votre rythme.</p>
+        </div>
+        <button class="cta-button" data-aos="fade-left">Débloquer l’accès</button>
+    </section>
+
+    <!-- price section -->
+
+    <section class="priceSection">
+        <small data-aos="zoom-in">Nos Offres de Formation</small>
+        <div class="heading" data-aos="zoom-in">
+            Choisissez le plan adapté à vos <span>objectifs</span>
+        </div>
+
+        <div class="container">
+            <div class="pricing-card" data-aos="fade-right">
+                <div class="plan-title">Basic</div>
+                <div class="plan-description">Idéal pour débuter et découvrir les bases du développement.</div>
+                <ul class="plan-features">
+                    <li>Graphic Design</li>
+                    <li>Web design</li>
+                    <li>UI/UX</li>
+                    <li>HTML/CSS</li>
+                    <li>Seo marketing</li>
+                </ul>
+                <div class="price">9000 F <span style="font-size: 0.5rem; font-weight: normal;">Mois</span>
+                    <br /><br />
+                    <button class="commonBTN">Commencer maintenant</button>
+                </div>
+            </div>
+
+            <div class="pricing-card featured" data-aos="fade-down">
+                <div class="plan-title">Standard</div>
+                <div class="plan-description">Parfait pour progresser et développer des compétences solides.</div>
+                <ul class="plan-features">
+                    <li>Graphic Design</li>
+                    <li>Web design</li>
+                    <li>UI/UX</li>
+                    <li>HTML/CSS</li>
+                    <li>Seo marketing</li>
+                </ul>
+                <div class="price">19000 F <span style="font-size: 0.5rem; font-weight: normal;">Mois</span>
+                    <br /><br />
+                    <button class="commonBTN">Lancer ma formation</button>
+                </div>
+            </div>
+
+            <div class="pricing-card" data-aos="fade-left">
+                <div class="plan-title">Premium</div>
+                <div class="plan-description">Pour ceux qui veulent devenir professionnels.</div>
+                <ul class="plan-features">
+                    <li>Graphic Design</li>
+                    <li>Web design</li>
+                    <li>UI/UX</li>
+                    <li>HTML/CSS</li>
+                    <li>Seo marketing</li>
+                </ul>
+                <div class="price">29000 F <span style="font-size: 0.5rem; font-weight: normal;">Mois</span>
+                    <br /><br />
+                    <button class="commonBTN">Accéder à l’offre complète</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- testimonials section -->
+
+    <section class="testimonialSection">
+    <small data-aos="zoom-in">Témoignages clients</small>
+    <h2 class="heading" data-aos="zoom-in">
+        Ce que disent <span>mes clients</span>
+    </h2>
+
+    <div class="testimonial-container" data-aos="fade-right">
+        <div class="testimonial-wrapper" id="testimonialWrapper">
+
+            <!-- Témoignage 1 -->
+            <div class="testimonial">
+                <div class="top-section">
+                    <div class="image">
+                        <img src="PHOTO FOR FLYER.jpeg" alt="Client 1">
+                    </div>
+                    <div class="info">
+                        <h3>Malick Diallo</h3>
+                        <p class="position">Étudiant en Développement Web</p>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="bottom-text">
+                    Grâce à cette plateforme, j’ai enfin compris les bases du HTML et du CSS. Les cours sont clairs et faciles à suivre
+                </p>
+            </div>
+
+            <!-- Témoignage 2 -->
+            <div class="testimonial">
+                <div class="top-section">
+                    <div class="image">
+                        <img src="temoi 3.jpg" alt="Client 2">
+                    </div>
+                    <div class="info">
+                        <h3>Yacine Sow</h3>
+                        <p class="position">Débutant en Python</p>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="bottom-text">
+                    Je partais de zéro en programmation. Aujourd’hui, je crée mes propres petits projets. Les explications sont simples et pratiques
+                </p>
+            </div>
+
+            <!-- Témoignage 3 -->
+            <div class="testimonial">
+                <div class="top-section">
+                    <div class="image">
+                        <img src="Dave.jpeg" alt="Client 3">
+                    </div>
+                    <div class="info">
+                        <h3>El Hadji Mbodji</h3>
+                        <p class="position">UI/UX Designer</p>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="bottom-text">
+                    Les formations sont modernes et bien structurées. J’ai amélioré mes compétences et gagné en confiance.
+                </p>
+            </div>
+
+            <!-- Témoignage 4 -->
+            <div class="testimonial">
+                <div class="top-section">
+                    <div class="image">
+                        <img src="Dave.jpeg" alt="Client 4">
+                    </div>
+                    <div class="info">
+                        <h3>Bachir Sall</h3>
+                        <p class="position">Responsable marketing</p>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="bottom-text">
+                    "Très satisfaite du résultat final. Je retravaillerai avec plaisir."
+                </p>
+            </div>
+
+        </div>
+
+        <div class="dots">
+            <span class="dot active" onclick="moveToSlide(0)"></span>
+            <span class="dot" onclick="moveToSlide(1)"></span>
+        </div>
+    </div>
+</section>
+
+    <!-- instructor section -->
+    <section class="intructor-section">
+  <div class="instructor-container">
+
+    <div class="intructor-image">
+      <!-- Cercles derrière -->
+      <div class="circle2-container">
+        <div class="circle2"></div>
+        <div class="circle2"></div>
+        <div class="circle2"></div>
+      </div>
+
+      <!-- Image devant -->
+      <img 
+        src="Young_afro_businesswoman_smiling_happily_with_friendly__confident__positive_look__offering_and_showing_an_object_or_concept__business_concept___Premium_Photo-removebg-preview (1).png"
+        alt="Instructor">
+    </div>
+
+    <div class="instructor-content">
+      <h1 class="heading">Devenez <span>instructeur</span></h1>
+      <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p> -->
+      <a class="commonBtn1">Je commence à enseigner aujourd'hui</a>
+    </div>
+
+  </div>
+</section>
+    <button id="backToTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- footer -->
+    <footer>
+        <div class="newsletter">
+            <h2>Abonnez-vous à notre newsletter</h2>
+            <p>Recevez les dernières nouveautés !</p>
+            <div class="form-container">
+                <input type="email" placeholder="Adress mail...">
+                <button class="cta-button">S’abonner</button>
+            </div>
+        </div>
+
+        <!-- footer bottom -->
+        <div class="footer-bottom">
+            <div class="footer-logo">
+                <i class="fa-solid fa-graduation-cap"></i> <strong>E-LEARNING</strong>
+            </div>
+            <div class="footer-links">
+                <a href="#">Accuil</a>
+                <a href="#">A propos</a>
+                <a href="#">Categorie</a>
+                <a href="#">Cours</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact us</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+
+        </div>
+        <div class="copyright">
+            Copiright @ 2026 <a href="#" style="color: var(--secondary-color); text-decoration: none;"> Emy-DevTech</a>.
+            Tout droit reserver
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="custom.js"></script>
+
+</body>
+
+</html>
